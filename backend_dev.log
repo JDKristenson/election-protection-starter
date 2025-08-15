@@ -1,0 +1,6 @@
+
+> backend@1.0.0 dev
+> node index.js
+
+[dotenv@17.2.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+Backend server listening at http://localhost:3001
